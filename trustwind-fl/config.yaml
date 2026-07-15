@@ -1,0 +1,24 @@
+seed: 42
+clients: 3
+samples_per_client: 450
+features:
+  - wind_speed
+  - active_power
+  - rotor_speed
+  - generator_speed
+  - gearbox_oil_temp
+  - generator_temp
+  - bearing_temp
+  - vibration_x
+  - vibration_y
+  - ambient_temp
+  - hydraulic_pressure
+  - reactive_power
+training:
+  rounds: 8
+  local_epochs: 2
+  batch_size: 64
+  learning_rate: 0.01
+  hidden_dim: 32
+privacy:
+  dp_noise_std: 0.015
